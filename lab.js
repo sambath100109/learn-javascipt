@@ -19,7 +19,7 @@ console.log(typeof d)
 console.log(typeof e)
 console.log(typeof f)
 console.log(typeof g)
-//1.3
+// 1.3
 let n  = "Jake";  //change const to let
 n ="Jin"
 
@@ -56,14 +56,14 @@ console.log("num1<=num2:",num1<=num2);
 console.log("num1!=num2:",num1!=num2);
 console.log("num1!==num2:",num1!==num2);
 //PART3
-//3.1
+// 3.1
 let score = 67
 if(score>=90) console.log("A")
 else if (score>=80) console.log("B")
 else if (score>=70) console.log("C")
 else if (score>=60) console.log("D")
 else console.l0og("F")
-//3.2
+// 3.2
 let day = 7
 switch(day){
     case 1: 
@@ -90,34 +90,34 @@ switch(day){
     default:
         console.log("Invalid number")
 }
-//3.3
+// 3.3
 let Age = 20
 let canVote = Age >= 18 ? true : false
 console.log(canVote)
 //PART4
-//4.1
+// 4.1
 for(let i=0;i<20;i++){
     if((i+1)% 2 == 0) console.log(i+1)
 }
-//4.2
+// 4.2
 let cd = 10
 while(cd>0){
     console.log(cd)
     cd--
 }
 console.log("Liftoff!")
-//4.3
+// 4.3
 const fruits = ["apple", "banana", "mango", "durian"];
 for(const f of fruits) console.log(f)
 const student = { name: "Louis", age: 16, major: "Computer Science" };
 for(const s in student) console.log(s+":",student[s])
 //PART5
-//5.1
+// 5.1
 const secretNumber = 7;
 let guess = 10-3; 
 if(guess === secretNumber) console.log("Correct!")
 else console.log("Try again next time!")
-// bonus
+// Bonus
 const secretNum = 7
 const guessNum = [0,1,2,3,4,5,6,7,8,9]
 for(const g of guessNum){
